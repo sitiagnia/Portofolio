@@ -66,11 +66,7 @@
 
       <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama" data-i18n-aria-label="navUtama">
         <a href="#beranda" class="nav-link" data-i18n="navBeranda">Beranda</a>
-        <a href="#skills" class="nav-link" data-i18n="navSkills">Keahlian</a>
-        <a href="#pengalaman" class="nav-link" data-i18n="navPengalaman">Pengalaman</a>
-        <a href="#karya" class="nav-link" data-i18n="navKarya">Karya</a>
-        <a href="#identitas" class="nav-link" data-i18n="navDataDiri">Data Diri</a>
-        <a href="#kontak" class="nav-link" data-i18n="navKontak">Kontak</a>
+        <a href="#tentang" class="nav-link" data-i18n="navTentang">Tentang</a>
       </nav>
 
       <div class="nav-actions">
@@ -90,29 +86,12 @@
 
   <main class="page" id="konten">
 
-    <!-- ===================== LAYAR PEMBUKA (SAPAAN) ===================== -->
-    <section class="welcome" id="beranda" aria-labelledby="judulHello">
+    <!-- ===================== 1. LAYAR PEMBUKA ===================== -->
+    <section class="welcome" id="beranda" aria-labelledby="judulWelcome">
       <div class="welcome-inner">
-        <!-- Stiker: klik untuk mengganti sapaan -->
-        <button type="button" class="sticker-btn welcome-sticker reveal" id="sticker" aria-label="Ganti sapaan" title="Klik aku!" data-i18n-aria-label="sapaanLabel" data-i18n-title="sapaanTitle">
-          <svg class="sticker" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-            <g fill="#e0574f">
-              <circle cx="96" cy="60" r="20"/><circle cx="85.5" cy="85.5" r="20"/>
-              <circle cx="60" cy="96" r="20"/><circle cx="34.5" cy="85.5" r="20"/>
-              <circle cx="24" cy="60" r="20"/><circle cx="34.5" cy="34.5" r="20"/>
-              <circle cx="60" cy="24" r="20"/><circle cx="85.5" cy="34.5" r="20"/>
-            </g>
-            <circle cx="60" cy="60" r="38" fill="#f47a6d"/>
-            <circle cx="47" cy="55" r="8" fill="#fff"/><circle cx="73" cy="55" r="8" fill="#fff"/>
-            <circle class="pupil" cx="48.5" cy="56.5" r="4" fill="#2d3038"/><circle class="pupil" cx="74.5" cy="56.5" r="4" fill="#2d3038"/>
-            <circle cx="40" cy="70" r="5.5" fill="#ffb8ad"/><circle cx="80" cy="70" r="5.5" fill="#ffb8ad"/>
-            <path d="M52 71q8 8 16 0" fill="none" stroke="#2d3038" stroke-width="3.5" stroke-linecap="round"/>
-          </svg>
-        </button>
-
-        <h1 class="hello-title welcome-title reveal" id="judulHello" style="--d: 1">Hello!</h1>
         <!-- GANTI: teks ucapan selamat datang -->
-        <p class="welcome-sub reveal" style="--d: 2">Welcome to my portfolio</p>
+        <h1 class="welcome-title reveal" id="judulWelcome">Welcome</h1>
+        <p class="welcome-sub reveal" style="--d: 1">to my portfolio</p>
       </div>
 
       <a href="#tentang" class="scroll-hint" aria-label="Gulir ke bawah" data-i18n-aria-label="gulir">
@@ -120,87 +99,23 @@
       </a>
     </section>
 
-    <!-- ===================== LEMBAR PROFIL ===================== -->
-    <section class="about" id="tentang" aria-labelledby="namaPanggilan">
-      <div class="about-grid">
+    <!-- ===================== 2. PERKENALAN ===================== -->
+    <section class="intro" id="tentang" aria-labelledby="judulIntro">
+      <div class="intro-inner">
+        <h2 class="intro-title reveal" id="judulIntro">
+          <span class="intro-hi">Hi, I'm</span>
+          <span class="nickname" id="namaPanggilan">AGNI</span>
+        </h2>
+        <p class="fullname reveal" id="namaUtama" style="--d: 1">Siti Agniatul Rohmah</p>
 
-        <!-- Foto profil: taruh file di asset/foto/profil.jpg (lokasinya diatur di js/data.js, bagian "foto"). Jika belum ada, tampil inisial nama -->
-        <figure class="photo reveal" id="photo">
-          <div class="photo-frame" data-avatar data-alt="Foto Siti Agniatul Rohmah" data-default="asset/foto/profil.jpg">
-            <span class="avatar-initials" data-inisial>SA</span>
-          </div>
-        </figure>
-
-        <!-- Nama & perkenalan -->
-        <div class="hello reveal" style="--d: 1">
-          <!-- Nama panggilan (besar) + nama lengkap, lalu perkenalan. Isinya diambil dari js/data.js -->
-          <div class="name-block">
-            <h2 class="nickname" id="namaPanggilan">AGNI</h2>
-            <p class="fullname" id="namaUtama">Siti Agniatul Rohmah</p>
-          </div>
-          <p class="hello-bio" id="isiBio"></p>
-          <p class="hello-bio" id="isiPenutup"></p>
-          <a href="#karya" class="btn btn-dark hello-cta">
-            <span data-i18n="lihatKarya">Lihat karya saya</span>
-            <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
-          </a>
+        <div class="intro-edu reveal" style="--d: 2">
+          <p class="intro-label" data-i18n="lulusan">Lulusan</p>
+          <p class="intro-kampus">Politeknik Negeri Subang</p>
+          <p data-i18n="jurusan">Jurusan Teknologi Informasi dan Komputer</p>
+          <p data-i18n="prodi">Program Studi D3 Sistem Informasi</p>
         </div>
-
-        <!-- Keahlian: klik ubin untuk melihat detail -->
-        <div class="block skills reveal" id="skills" style="--d: 2">
-          <h2 class="block-title" data-i18n="judulSkills">Keahlian</h2>
-          <!-- Ubin keahlian dibuat dari js/data.js (bagian "skills") -->
-          <div class="skill-grid" id="isiSkills" role="group" aria-label="Pilih keahlian untuk melihat detail" data-i18n-aria-label="pilihSkill"></div>
-
-          <div class="skill-detail" id="skillDetail" aria-live="polite">
-            <div class="skill-detail-head">
-              <strong id="skillName"></strong>
-              <span id="skillPct"></span>
-            </div>
-            <div class="skill-bar"><span id="skillBar"></span></div>
-            <p id="skillDesc"></p>
-          </div>
-        </div>
-
-        <!-- Pendidikan -->
-        <div class="block education reveal" id="pendidikan" style="--d: 3">
-          <h2 class="block-title" data-i18n="judulPendidikan">Pendidikan</h2>
-          <!-- Dibuat dari js/data.js (bagian "pendidikan") -->
-          <div id="isiPendidikan"></div>
-        </div>
-
-        <!-- Pengalaman -->
-        <div class="block experience reveal" id="pengalaman" style="--d: 4">
-          <h2 class="block-title" data-i18n="judulPengalaman">Pengalaman</h2>
-          <!-- Dibuat dari js/data.js (bagian "pengalaman") -->
-          <div id="isiPengalaman"></div>
-        </div>
-
-        <!-- Kontak cepat dibuat dari js/data.js (bagian "kontak"); ikon salin untuk menyalin teks -->
-        <ul class="contact reveal" id="kontak" aria-label="Kontak" data-i18n-aria-label="kontak" style="--d: 5"></ul>
-
       </div>
     </section>
-
-    <!-- ===================== KARYA ===================== -->
-    <!-- Isi karya diambil dari js/data.js (bagian "karya") -->
-    <section class="works-section" id="karya" aria-labelledby="judulKarya">
-      <div class="works-intro reveal">
-        <h2 class="block-title" id="judulKarya" data-i18n="karyaJudul">Karya Saya</h2>
-        <p class="works-sub" data-i18n="karyaSub">Kumpulan hasil karya saya, mulai dari desain logo, desain grafis, hingga desain antarmuka dan website.</p>
-      </div>
-      <div class="filter-bar" id="filterKarya" role="group" aria-label="Saring berdasarkan kategori"></div>
-      <div class="works-grid" id="isiKarya"></div>
-      <p class="works-empty" id="karyaKosong" data-i18n="kosong" hidden>Karya akan segera ditambahkan. Nantikan, ya!</p>
-    </section>
-
-    <!-- ===================== DATA DIRI ===================== -->
-    <section class="profile" id="identitas" aria-labelledby="judulDataDiri">
-      <h2 class="block-title reveal" id="judulDataDiri" data-i18n="judulDataDiri">Data Diri</h2>
-      <!-- Dibuat dari js/data.js (nama + bagian "dataDiri") -->
-      <dl class="profile-list reveal" id="isiDataDiri"></dl>
-    </section>
-
 
   </main>
 
@@ -217,32 +132,6 @@
   <a href="#beranda" class="float-top" id="floatTop" aria-label="Kembali ke atas" data-i18n-aria-label="keAtas">
     <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-up"/></svg>
   </a>
-
-  <!-- ===================== POP-UP DETAIL KARYA ===================== -->
-  <dialog class="work-dialog" id="dialogKarya" aria-labelledby="detailJudul">
-    <div class="work-dialog-body">
-      <div class="detail-media" id="detailMedia"></div>
-      <div class="detail-info">
-        <p class="detail-meta" id="detailMeta"></p>
-        <h2 class="detail-judul" id="detailJudul"></h2>
-        <p class="detail-deskripsi" id="detailDeskripsi"></p>
-        <div class="detail-alat" id="detailAlat"></div>
-        <a class="btn btn-dark" id="detailLink" href="#" target="_blank" rel="noopener" hidden>
-          <span data-i18n="kunjungi">Lihat karya</span>
-          <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-external"/></svg>
-        </a>
-      </div>
-    </div>
-    <button type="button" class="dialog-btn dialog-close" id="detailTutup" aria-label="Tutup" data-i18n-aria-label="tutup">
-      <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>
-    </button>
-    <button type="button" class="dialog-btn dialog-prev" id="detailPrev" aria-label="Karya sebelumnya" data-i18n-aria-label="sebelumnya">
-      <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-left"/></svg>
-    </button>
-    <button type="button" class="dialog-btn dialog-next" id="detailNext" aria-label="Karya berikutnya" data-i18n-aria-label="berikutnya">
-      <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-right"/></svg>
-    </button>
-  </dialog>
 
   <!-- Notifikasi kecil -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

@@ -785,7 +785,7 @@ section[id],
 /* HP sangat kecil */
 @media (max-width: 380px) {
   .hello-title { font-size: 3.1rem; }
-  .welcome-title { font-size: 4.6rem; }
+  .welcome-title { font-size: 3.6rem; }
   .sticker { width: 68px; }
 }
 
@@ -1032,4 +1032,64 @@ section[id],
     transition-duration: 0.01ms !important;
     transition-delay: 0s !important;
   }
+}
+
+/* ===== Layar pembuka "Welcome to my portfolio" (judul) ===== */
+.welcome-title {
+  font-size: clamp(3.6rem, 19vw, 12rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+.welcome-sub { margin-top: 4px; }
+
+/* ===== Perkenalan: Hi, I'm AGNI ===== */
+.intro {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--nav-h) + 32px) 0 64px;
+}
+.intro-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.intro-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 0.28em;
+  font-size: clamp(2.6rem, 8vw, 6.4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.intro-title .nickname { font-size: 1em; letter-spacing: 0.04em; }
+.intro .fullname { margin-top: clamp(10px, 1.6vw, 18px); font-size: clamp(1rem, 1.8vw, 1.45rem); }
+.intro-edu {
+  margin-top: clamp(28px, 4vw, 48px);
+  padding-top: clamp(20px, 2.6vw, 30px);
+  border-top: 2px solid var(--accent);
+  max-width: 34rem;
+  display: grid;
+  gap: 4px;
+  color: var(--ink-soft);
+  font-size: clamp(0.98rem, 1.3vw, 1.12rem);
+}
+.intro-label {
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.intro-kampus {
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
 }
