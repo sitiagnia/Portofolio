@@ -1577,3 +1577,6 @@ section[id],
   .kegiatan-grid { grid-template-columns: 1fr; gap: 40px; }
   .foto-tempel { width: calc(100% - 24px); }
 }
+
+/* Foto PKL: jaga wajah tetap terlihat saat dipotong 16:10 */
+.foto-tempel img.foto-pkl { object-position: 50% 45%; }
