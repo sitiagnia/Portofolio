@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=20261204e">
+  <link rel="stylesheet" href="css/style.css?v=20261204f">
 
   <!-- Terapkan tema tersimpan sebelum halaman tampil (mencegah layar berkedip) -->
   <script>
@@ -47,6 +47,7 @@
     <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></symbol>
     <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
     <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8z"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
@@ -67,6 +68,7 @@
       <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama" data-i18n-aria-label="navUtama">
         <a href="#beranda" class="nav-link" data-i18n="navBeranda">Beranda</a>
         <a href="#tentang" class="nav-link" data-i18n="navTentang">Tentang</a>
+        <a href="#keahlian" class="nav-link" data-i18n="navKeahlian">Keahlian</a>
         <a href="#organisasi" class="nav-link" data-i18n="navOrganisasi">Organisasi</a>
         <a href="#pkl" class="nav-link" data-i18n="navPkl">PKL</a>
         <a href="#kegiatan" class="nav-link" data-i18n="navKegiatan">Kegiatan</a>
@@ -193,6 +195,71 @@
     </section>
 
 
+
+    <!-- ===================== 3. KEAHLIAN ===================== -->
+    <section class="slide slide-skill" id="keahlian" aria-labelledby="judulKeahlian">
+      <div class="kegiatan-head">
+        <span class="tag reveal" data-i18n="tagKeahlian">Keahlian</span>
+        <h2 class="judul-slide reveal" id="judulKeahlian" style="--d: 1">Hard &amp; Soft Skill</h2>
+      </div>
+
+      <div class="skill-layout">
+
+        <!-- Kiri: hard skill -->
+        <article class="panel-skill panel-hard reveal" style="--d: 2">
+          <span class="lakban lakban-tengah" aria-hidden="true"></span>
+          <h3>Hard Skill</h3>
+          <ul class="daftar-skill">
+            <li>
+              <span class="skill-ikon ikon-pink"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-layout"/></svg></span>
+              <div><strong>Figma</strong><span data-i18n="figmaDesk">Desain UI/UX</span></div>
+            </li>
+            <li>
+              <span class="skill-ikon ikon-ungu"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pen"/></svg></span>
+              <div><strong data-i18n="ilustrasiNama">Ilustrasi Digital</strong><span data-i18n="ilustrasiDesk">Gambar &amp; logo</span></div>
+            </li>
+            <li>
+              <span class="skill-ikon ikon-tosca"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg></span>
+              <div><strong>Microsoft Office</strong><span data-i18n="officeDesk">Word, Excel, PowerPoint, dan lainnya</span></div>
+            </li>
+            <li>
+              <span class="skill-ikon ikon-kuning"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span>
+              <div><strong data-i18n="codingNama">Dasar Pemrograman</strong><span data-i18n="codingDesk">Coding tingkat dasar</span></div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Kanan: sertifikasi + soft skill -->
+        <div class="skill-kanan">
+          <article class="panel-skill panel-sertif reveal" style="--d: 3">
+            <h3 data-i18n="sertJudul">Sertifikasi</h3>
+            <ul class="daftar-sertif">
+              <li>
+                <div><strong>MOS Excel 2019</strong><span>Microsoft Office Specialist</span></div>
+                <span class="badge badge-ok" data-i18n="badgeSertifikat">Tersertifikasi</span>
+              </li>
+              <li>
+                <div><strong>Data Analyst</strong><span data-i18n="dataAnalystDesk">Sertifikasi analisis data</span></div>
+                <!-- GANTI jadi "Tersertifikasi" (badge-ok) kalau sertifikatnya sudah keluar -->
+                <span class="badge badge-tunggu" data-i18n="badgeMenyusul">Sertifikat menyusul</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="panel-skill panel-soft reveal" style="--d: 4">
+            <h3>Soft Skill</h3>
+            <!-- Komunikasi = dari Agni. Tiga lainnya = saran dari pengalaman (hapus kalau tidak sesuai) -->
+            <ul class="chip-soft">
+              <li data-i18n="softKomunikasi">Komunikasi</li>
+              <li data-i18n="softPemimpin">Kepemimpinan</li>
+              <li data-i18n="softTim">Kerja Sama Tim</li>
+              <li data-i18n="softKreatif">Kreativitas</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
     <!-- ===================== 3. PENGALAMAN ORGANISASI ===================== -->
     <section class="slide slide-org" id="organisasi" aria-labelledby="judulOrganisasi">
       <div class="slide-grid">
@@ -321,7 +388,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <!-- Isi portofolio (ubah lewat isi-data.html atau langsung di VS Code) -->
-  <script src="js/data.js?v=20261204e"></script>
-  <script src="js/script.js?v=20261204e"></script>
+  <script src="js/data.js?v=20261204f"></script>
+  <script src="js/script.js?v=20261204f"></script>
 </body>
 </html>
