@@ -1592,3 +1592,22 @@ section[id],
   transform: scale(1.35);
   transform-origin: 50% 55%;
 }
+
+/* Media sosial di bagian Tentang */
+.sosmed { margin-top: clamp(22px, 3vw, 32px); }
+.sosmed-judul { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.sosmed-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.sosmed-list a {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 16px 6px 6px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  font-weight: 600; font-size: 0.92rem; color: var(--ink);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.sosmed-list a:hover { transform: translateY(-3px); border-color: var(--lime); }
+.sosmed-ic { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: #fff; }
+.sosmed-ic .ic { width: 18px; height: 18px; }
+.sosmed-ig .sosmed-ic { background: linear-gradient(45deg, #f9a825, #e1306c 50%, #833ab4); }
+.sosmed-in .sosmed-ic { background: #0a66c2; }
+.sosmed-gh .sosmed-ic { background: #f3efff; color: #0c0a13; }
+@media (max-width: 800px) { .sosmed { display: flex; flex-direction: column; align-items: center; } .sosmed-list { justify-content: center; } }

@@ -114,7 +114,7 @@ window.DATA_PORTOFOLIO = {
     "telepon": "",
     "whatsapp": "",
     "email": "sitiagnii07@gmail.com",
-    "linkedin": "siti-agniatul-rohmah-147392371",
+    "linkedin": "siti-agniatul-rohmah",
     "github": "sitiagnia",
     "instagram": "aagniiaa"
   },
