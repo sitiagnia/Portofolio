@@ -1580,3 +1580,15 @@ section[id],
 
 /* Foto PKL: jaga wajah tetap terlihat saat dipotong 16:10 */
 .foto-tempel img.foto-pkl { object-position: 50% 45%; }
+
+/* Foto organisasi: bingkai 3:2, diperbesar ke arah rombongan */
+.foto-zoom { aspect-ratio: 3 / 2; overflow: hidden; border-radius: 2px; }
+.foto-tempel .foto-zoom img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: 50% 55%;
+  transform: scale(1.35);
+  transform-origin: 50% 55%;
+}
