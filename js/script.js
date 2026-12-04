@@ -31,6 +31,18 @@ const TEKS = {
     navBeranda: 'Beranda', navSkills: 'Keahlian', navPengalaman: 'Pengalaman', navDataDiri: 'Data Diri', navKontak: 'Kontak', navKarya: 'Karya',
     keBeranda: 'Kembali ke beranda', gulir: 'Gulir ke bawah', navTentang: 'Tentang', pitaBidang: 'Sistem Informasi', kartuProdi: 'D3 Sistem Informasi',
     lulusan: 'Lulusan', jurusan: 'Jurusan Teknologi Informasi dan Komputer', prodi: 'Program Studi D3 Sistem Informasi',
+    navOrganisasi: 'Organisasi', navPkl: 'PKL', navKegiatan: 'Kegiatan',
+    tagOrganisasi: 'Organisasi', judulOrganisasi: 'Pengalaman Organisasi',
+    himaKepanjangan: 'Himpunan Mahasiswa Teknologi Informasi dan Komputer, Politeknik Negeri Subang',
+    peranAnggota: 'Anggota Biro Komunikasi dan Informasi (Kominfo)', peranKepala: 'Kepala Biro Komunikasi dan Informasi (Kominfo)',
+    periode1: 'Periode pertama', periode2: 'Periode kedua', altHima: 'Agni bersama pengurus HIMATIKOM',
+    tagPkl: 'PKL', judulPkl: 'Praktik Kerja Lapangan', labelPkl: 'PKL · 3 bulan', fotoMenyusul: 'Foto menyusul',
+    labelPosisi: 'Posisi', labelDurasi: 'Durasi', isiDurasi: '3 bulan',
+    tagKegiatan: 'Kegiatan Lain', judulKegiatan: 'Kegiatan & Proyek', tontonYt: 'Tonton di YouTube',
+    talentKicker: 'Talent Video', talentJudul: 'Video Pengenalan Lingkungan Jurusan',
+    talentDesk: 'Menjadi talent dalam video pengenalan lingkungan Jurusan Teknologi Informasi dan Komputer, Politeknik Negeri Subang.',
+    proyekKicker: 'Proyek Bersama Dosen',
+    proyekDesk: 'Ikut membangun Ekosistem Sadawarna Cerdas: Pemberdayaan POLSUB untuk UMKM Terdampak Bendungan melalui Triple Helix.',
     temaKeGelap: 'Ganti ke tema gelap', temaKeTerang: 'Ganti ke tema terang',
     bukaMenu: 'Buka menu', tutupMenu: 'Tutup menu',
     gantiBahasa: 'Switch to English',
@@ -61,6 +73,18 @@ const TEKS = {
     navBeranda: 'Home', navSkills: 'Skills', navPengalaman: 'Experience', navDataDiri: 'Profile', navKontak: 'Contact', navKarya: 'Works',
     keBeranda: 'Back to home', gulir: 'Scroll down', navTentang: 'About', pitaBidang: 'Information Systems', kartuProdi: 'D3 Information Systems',
     lulusan: 'Graduate of', jurusan: 'Department of Information Technology and Computer', prodi: 'D3 (Diploma) Information Systems Study Program',
+    navOrganisasi: 'Organization', navPkl: 'Internship', navKegiatan: 'Activities',
+    tagOrganisasi: 'Organization', judulOrganisasi: 'Organizational Experience',
+    himaKepanjangan: 'Information Technology and Computer Student Association, Politeknik Negeri Subang',
+    peranAnggota: 'Member of the Communication and Information Bureau (Kominfo)', peranKepala: 'Head of the Communication and Information Bureau (Kominfo)',
+    periode1: 'First term', periode2: 'Second term', altHima: 'Agni with HIMATIKOM members',
+    tagPkl: 'Internship', judulPkl: 'Field Internship (PKL)', labelPkl: 'Internship · 3 months', fotoMenyusul: 'Photo coming soon',
+    labelPosisi: 'Position', labelDurasi: 'Duration', isiDurasi: '3 months',
+    tagKegiatan: 'Other Activities', judulKegiatan: 'Activities & Projects', tontonYt: 'Watch on YouTube',
+    talentKicker: 'Video Talent', talentJudul: 'Department Introduction Video',
+    talentDesk: 'Appeared as talent in the campus introduction video for the Department of Information Technology and Computer, Politeknik Negeri Subang.',
+    proyekKicker: 'Project with Lecturers',
+    proyekDesk: 'Helped build the Sadawarna Cerdas Ecosystem: empowering MSMEs affected by the dam through POLSUB and the Triple Helix model.',
     temaKeGelap: 'Switch to dark theme', temaKeTerang: 'Switch to light theme',
     bukaMenu: 'Open menu', tutupMenu: 'Close menu',
     gantiBahasa: 'Ganti ke Bahasa Indonesia',
@@ -218,7 +242,7 @@ function initTema() {
 function terapkanTeksAntarmuka() {
   document.documentElement.lang = bahasa;
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
-  ['aria-label', 'title', 'placeholder'].forEach((attr) => {
+  ['aria-label', 'title', 'placeholder', 'alt'].forEach((attr) => {
     document.querySelectorAll(`[data-i18n-${attr}]`).forEach((el) => {
       el.setAttribute(attr, t(el.getAttribute(`data-i18n-${attr}`)));
     });

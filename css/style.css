@@ -1327,3 +1327,253 @@ section[id],
   .nav-menu { grid-column: 2; }
   .nav-actions { grid-column: 3; justify-self: end; margin-left: 0; }
 }
+
+/* =========================================================
+   SLIDE PENGALAMAN — organisasi, PKL, kegiatan & proyek
+   ========================================================= */
+
+/* Foto agni.png di kartu lanyard: diperbesar ke bagian pinggang ke atas */
+.idcard .photo-frame img {
+  transform: scale(2);
+  transform-origin: 52% 50%;
+  animation: munculPelan 0.45s ease;
+}
+@keyframes munculPelan { from { opacity: 0; } to { opacity: 1; } }
+
+.slide {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  align-content: center;
+  padding: calc(var(--nav-h) + 40px) 0 80px;
+}
+.slide::before {                    /* latar selebar layar */
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  z-index: -1;
+}
+.slide-org::before {
+  background:
+    radial-gradient(ellipse 50% 45% at 85% 30%, rgba(255, 79, 163, 0.14), transparent 70%),
+    linear-gradient(180deg, #101a2c 0%, #0c0a13 30%, #0c0a13 100%);
+}
+.slide-pkl::before {
+  background:
+    radial-gradient(ellipse 50% 45% at 15% 40%, rgba(200, 239, 111, 0.10), transparent 70%),
+    #0c0a13;
+}
+.slide-kegiatan::before {
+  background: linear-gradient(180deg, #0c0a13 0%, #0c0a13 40%, #23175a 85%, #3d2a8f 100%);
+}
+
+.slide-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 96px);
+  max-width: 1120px;
+  width: 100%;
+  margin-inline: auto;
+}
+.slide-grid-balik { grid-template-columns: 1.1fr 1fr; }
+
+.slide-text { display: flex; flex-direction: column; align-items: flex-start; }
+.judul-slide {
+  margin-top: 14px;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.3rem, 5vw, 4.2rem);
+  line-height: 1.05;
+  color: #e4e8f3;
+}
+.org-nama {
+  margin-top: clamp(16px, 2vw, 24px);
+  font-family: var(--font-judul);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1;
+  color: var(--lime);
+  text-shadow: 0.05em 0.05em 0 var(--violet);
+}
+.org-sub { margin-top: 8px; color: var(--ink-soft); max-width: 32rem; }
+
+/* Poin di kiri */
+.poin {
+  margin-top: clamp(24px, 3vw, 36px);
+  display: grid;
+  gap: 14px;
+  width: 100%;
+  max-width: 34rem;
+}
+.poin li {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  padding: 16px 20px 16px 46px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.poin li::before {                  /* titik poin */
+  content: "";
+  position: absolute;
+  left: 20px;
+  top: 22px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(255, 79, 163, 0.2);
+}
+.poin li:nth-child(2)::before { background: var(--lime); box-shadow: 0 0 0 4px rgba(200, 239, 111, 0.2); }
+.poin-tahun {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lime);
+}
+.poin strong { font-size: clamp(1rem, 1.4vw, 1.12rem); font-weight: 700; color: var(--ink); line-height: 1.35; }
+.poin-ket { font-size: 0.88rem; color: var(--muted); }
+
+/* Foto yang ditempel lakban */
+.foto-tempel {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 560px;
+  padding: 14px 14px 56px;
+  background: #f6f1e7;
+  border-radius: 4px;
+  box-shadow: 0 30px 50px -24px rgba(0, 0, 0, 0.9);
+  rotate: 2.5deg;
+}
+.foto-tempel-pkl { rotate: -2.5deg; max-width: 500px; }
+.foto-tempel img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 50% 35%;
+  border-radius: 2px;
+}
+.foto-kosong {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 10px;
+  aspect-ratio: 16 / 10;
+  border: 2px dashed #c9c0ae;
+  border-radius: 2px;
+  background: #ebe4d6;
+  color: #8a806c;
+  font-weight: 600;
+}
+.foto-kosong .ic { width: 42px; height: 42px; }
+
+/* Potongan lakban warna (ujung bergerigi) */
+.lakban {
+  position: absolute;
+  z-index: 2;
+  width: clamp(90px, 11vw, 130px);
+  height: 34px;
+  opacity: 0.88;
+  clip-path: polygon(0 8%, 4% 0, 8% 10%, 12% 0, 88% 0, 92% 10%, 96% 0, 100% 8%, 100% 92%, 96% 100%, 92% 90%, 88% 100%, 12% 100%, 8% 90%, 4% 100%, 0 92%);
+  background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 6px, transparent 6px 12px);
+}
+.lakban-kiri  { top: -14px; left: -30px; transform: rotate(-32deg); background-color: var(--accent); }
+.lakban-kanan { top: -12px; right: -30px; transform: rotate(28deg); background-color: var(--tosca); }
+.foto-tempel-pkl .lakban-kiri  { background-color: var(--kuning); }
+.foto-tempel-pkl .lakban-kanan { background-color: var(--violet); }
+
+/* Label di bawah foto */
+.label-foto {
+  position: absolute;
+  left: -18px;
+  bottom: -22px;
+  display: grid;
+  gap: 1px;
+  padding: 10px 18px 10px 16px;
+  background: var(--kuning);
+  color: #2a1f63;
+  border-radius: 4px;
+  transform: rotate(-4deg);
+  box-shadow: 0 12px 22px -12px rgba(0, 0, 0, 0.8);
+}
+.label-foto::after {                /* garis putus-putus seperti stiker label */
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1.5px dashed rgba(42, 31, 99, 0.45);
+  border-radius: 3px;
+  pointer-events: none;
+}
+.label-foto strong { font-family: var(--font-judul); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.3rem); line-height: 1.1; }
+.label-foto span { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; }
+.foto-tempel-pkl .label-foto { left: auto; right: -18px; transform: rotate(3deg); background: var(--accent); color: #fff; }
+.foto-tempel-pkl .label-foto::after { border-color: rgba(255, 255, 255, 0.55); }
+
+/* Kegiatan & proyek */
+.kegiatan-head { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.kegiatan-grid {
+  margin: clamp(40px, 5vw, 64px) auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 48px);
+  max-width: 1040px;
+  width: 100%;
+}
+.kartu-kegiatan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(30px, 3.4vw, 40px) clamp(24px, 3vw, 34px) clamp(24px, 3vw, 30px);
+  border-radius: 34px 14px 14px 14px;
+  color: #1d1a2b;
+}
+.kartu-biru { background: #b9c6e4; rotate: -1.2deg; }
+.kartu-krem { background: var(--krem); rotate: 1.2deg; }
+.kartu-kegiatan h3 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.45rem, 2.4vw, 1.9rem); line-height: 1.15; }
+.kartu-kegiatan p { color: #3a3550; }
+.kegiatan-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c2337a !important;
+}
+.lakban-tengah { top: -16px; left: 50%; margin-left: -55px; width: 110px; transform: rotate(-4deg); background-color: var(--accent); }
+.kartu-krem .lakban-tengah { background-color: var(--violet); transform: rotate(5deg); }
+
+.yt-link {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 10px;
+  border-radius: 999px;
+  background: #1d1a2b;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.kartu-kegiatan .yt-link { margin-top: 12px; }
+.yt-link:hover { transform: translateY(-2px); background: #000; }
+.yt-ikon { width: 34px; height: auto; }
+
+/* Tablet & HP */
+@media (max-width: 800px) {
+  .slide-grid,
+  .slide-grid-balik { grid-template-columns: 1fr; gap: 56px; }
+  .slide-grid-balik .foto-tempel { order: 2; }
+  .kegiatan-grid { grid-template-columns: 1fr; gap: 40px; }
+  .foto-tempel { width: calc(100% - 24px); }
+}

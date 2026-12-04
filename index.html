@@ -67,6 +67,9 @@
       <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama" data-i18n-aria-label="navUtama">
         <a href="#beranda" class="nav-link" data-i18n="navBeranda">Beranda</a>
         <a href="#tentang" class="nav-link" data-i18n="navTentang">Tentang</a>
+        <a href="#organisasi" class="nav-link" data-i18n="navOrganisasi">Organisasi</a>
+        <a href="#pkl" class="nav-link" data-i18n="navPkl">PKL</a>
+        <a href="#kegiatan" class="nav-link" data-i18n="navKegiatan">Kegiatan</a>
       </nav>
 
       <div class="nav-actions">
@@ -122,7 +125,7 @@
     <section class="intro" id="tentang" aria-labelledby="judulIntro">
       <div class="intro-grid">
 
-        <!-- Kartu identitas bergantung di tali. Foto: asset/foto/agni-kartu.jpg (potongan dari agni.png) (jika belum ada, tampil inisial) -->
+        <!-- Kartu identitas bergantung di tali. Foto: asset/foto/agni.png (jika belum ada, tampil inisial) -->
         <div class="lanyard reveal" aria-hidden="true">
           <div class="idcard-ayun">
           <span class="tali"></span>
@@ -132,7 +135,7 @@
             <path d="M20 26c-9 0-13 7-13 15s5 15 13 15 13-7 13-15-4-15-13-15zm0 6c5 0 7 4 7 9s-2 9-7 9-7-4-7-9 2-9 7-9z" fill="#d7dbe8"/>
           </svg>
           <figure class="idcard">
-            <div class="photo-frame" data-avatar data-alt="Foto Siti Agniatul Rohmah" data-default="asset/foto/agni-kartu.jpg">
+            <div class="photo-frame" data-avatar data-alt="Foto Siti Agniatul Rohmah" data-default="asset/foto/agni.png">
               <span class="avatar-initials" data-inisial>SA</span>
             </div>
             <figcaption>
@@ -161,6 +164,117 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+
+    <!-- ===================== 3. PENGALAMAN ORGANISASI ===================== -->
+    <section class="slide slide-org" id="organisasi" aria-labelledby="judulOrganisasi">
+      <div class="slide-grid">
+
+        <!-- Kiri: poin keanggotaan -->
+        <div class="slide-text">
+          <span class="tag reveal" data-i18n="tagOrganisasi">Organisasi</span>
+          <h2 class="judul-slide reveal" id="judulOrganisasi" data-i18n="judulOrganisasi" style="--d: 1">Pengalaman Organisasi</h2>
+          <p class="org-nama reveal" style="--d: 2">HIMATIKOM</p>
+          <p class="org-sub reveal" data-i18n="himaKepanjangan" style="--d: 2">Himpunan Mahasiswa Teknologi Informasi dan Komputer, Politeknik Negeri Subang</p>
+
+          <ul class="poin reveal" style="--d: 3">
+            <li>
+              <span class="poin-tahun">2023 – 2024</span>
+              <strong data-i18n="peranAnggota">Anggota Biro Komunikasi dan Informasi (Kominfo)</strong>
+              <span class="poin-ket" data-i18n="periode1">Periode pertama</span>
+            </li>
+            <li>
+              <span class="poin-tahun">2024 – 2025</span>
+              <strong data-i18n="peranKepala">Kepala Biro Komunikasi dan Informasi (Kominfo)</strong>
+              <span class="poin-ket" data-i18n="periode2">Periode kedua</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kanan: foto ditempel lakban + label -->
+        <figure class="foto-tempel reveal" style="--d: 2">
+          <span class="lakban lakban-kiri" aria-hidden="true"></span>
+          <span class="lakban lakban-kanan" aria-hidden="true"></span>
+          <img src="asset/foto/kepala%20biro.png" alt="Agni bersama pengurus HIMATIKOM" data-i18n-alt="altHima" decoding="async">
+          <figcaption class="label-foto">
+            <strong>HIMATIKOM</strong>
+            <span>2023–2024 · 2024–2025</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ===================== 4. PKL ===================== -->
+    <section class="slide slide-pkl" id="pkl" aria-labelledby="judulPkl">
+      <div class="slide-grid slide-grid-balik">
+
+        <!-- Foto PKL: belum ada. Nanti taruh file di asset/foto/, lalu ganti isi .foto-kosong dengan:
+             <img src="asset/foto/nama-file.jpg" alt="Agni saat PKL di Telkom Indonesia" loading="lazy"> -->
+        <figure class="foto-tempel foto-tempel-pkl reveal">
+          <span class="lakban lakban-kiri" aria-hidden="true"></span>
+          <span class="lakban lakban-kanan" aria-hidden="true"></span>
+          <div class="foto-kosong">
+            <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-image"/></svg>
+            <span data-i18n="fotoMenyusul">Foto menyusul</span>
+          </div>
+          <figcaption class="label-foto">
+            <strong>TELKOM INDONESIA</strong>
+            <span data-i18n="labelPkl">PKL · 3 bulan</span>
+          </figcaption>
+        </figure>
+
+        <div class="slide-text">
+          <span class="tag reveal" data-i18n="tagPkl">PKL</span>
+          <h2 class="judul-slide reveal" id="judulPkl" data-i18n="judulPkl" style="--d: 1">Praktik Kerja Lapangan</h2>
+          <p class="org-nama reveal" style="--d: 2">Telkom Indonesia</p>
+
+          <ul class="poin reveal" style="--d: 3">
+            <li>
+              <span class="poin-tahun" data-i18n="labelPosisi">Posisi</span>
+              <strong>Staff IT</strong>
+            </li>
+            <li>
+              <span class="poin-tahun" data-i18n="labelDurasi">Durasi</span>
+              <strong data-i18n="isiDurasi">3 bulan</strong>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== 5. KEGIATAN & PROYEK ===================== -->
+    <section class="slide slide-kegiatan" id="kegiatan" aria-labelledby="judulKegiatan">
+      <div class="kegiatan-head">
+        <span class="tag reveal" data-i18n="tagKegiatan">Kegiatan Lain</span>
+        <h2 class="judul-slide reveal" id="judulKegiatan" data-i18n="judulKegiatan" style="--d: 1">Kegiatan &amp; Proyek</h2>
+      </div>
+
+      <div class="kegiatan-grid">
+        <article class="kartu-kegiatan kartu-biru reveal" style="--d: 2">
+          <span class="lakban lakban-tengah" aria-hidden="true"></span>
+          <p class="kegiatan-kicker" data-i18n="talentKicker">Talent Video</p>
+          <h3 data-i18n="talentJudul">Video Pengenalan Lingkungan Jurusan</h3>
+          <p data-i18n="talentDesk">Menjadi talent dalam video pengenalan lingkungan Jurusan Teknologi Informasi dan Komputer, Politeknik Negeri Subang.</p>
+          <a class="yt-link" href="https://youtu.be/FeurTSwwtMk" target="_blank" rel="noopener" aria-label="Tonton di YouTube" data-i18n-aria-label="tontonYt" title="YouTube">
+            <svg class="yt-ikon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
+            <span>YouTube</span>
+          </a>
+        </article>
+
+        <article class="kartu-kegiatan kartu-krem reveal" style="--d: 3">
+          <span class="lakban lakban-tengah" aria-hidden="true"></span>
+          <p class="kegiatan-kicker" data-i18n="proyekKicker">Proyek Bersama Dosen</p>
+          <h3>Ekosistem Sadawarna Cerdas</h3>
+          <p data-i18n="proyekDesk">Ikut membangun Ekosistem Sadawarna Cerdas: Pemberdayaan POLSUB untuk UMKM Terdampak Bendungan melalui Triple Helix.</p>
+          <a class="yt-link" href="https://youtu.be/t8-RqQgePgk" target="_blank" rel="noopener" aria-label="Tonton di YouTube" data-i18n-aria-label="tontonYt" title="YouTube">
+            <svg class="yt-ikon" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
+            <span>YouTube</span>
+          </a>
+        </article>
       </div>
     </section>
 
