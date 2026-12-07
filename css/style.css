@@ -1814,3 +1814,16 @@ section[id],
 @media (max-width: 520px) {
   .projek-catatan { border-radius: 18px; }
 }
+
+/* Project Days: peran & teknologi */
+.kartu-projek .projek-peran { color: var(--ink); font-size: 0.95rem; }
+.projek-peran strong { color: var(--lime); font-weight: 700; }
+.kartu-projek .projek-stack {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.8rem !important;
+  color: var(--ink-soft);
+}
